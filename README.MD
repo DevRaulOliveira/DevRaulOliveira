@@ -60,7 +60,7 @@ Transformo dados brutos em decisões de negócio, com governança, qualidade e e
 
 ### 📈 Linguagens mais usadas
  
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=extended&langs_count=8&hide_border=true&title_color=00E5FF&text_color=FF9E00&bg_color=00000000)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=00E5FF&text_color=FF9E00&bg_color=00000000)
 
 ### 📬 Contato
 
@@ -121,7 +121,8 @@ I turn raw data into business decisions, with governance, quality, and scale. I 
 
 ### 📈 Linguagens mais usadas
  
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=008f11&text_color=8b949e&bg_color=00000000)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?
+username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=00E5FF&text_color=FF9E00&bg_color=00000000)
 
 ### 📬 Contact
 
