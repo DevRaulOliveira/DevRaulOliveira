@@ -39,6 +39,7 @@ Transformo dados brutos em decisões de negócio, com governança, qualidade e e
 | [**Monitoramento de banco de dados**](https://github.com/DevRaulOliveira/monitoramento-banco-dados-sql) | Valida diariamente frequência, prazo e volume das atualizações, com stored procedure dinâmica | Oracle 19c · SQL · Power BI |
 | [**Receita Federal Data Pipeline**](https://github.com/DevRaulOliveira/receita-federal-data-pipeline) | Ingestão incremental dos dados públicos do CNPJ, com hash SHA-256, auditoria e saída em Parquet (anonimização LGPD em desenvolvimento) | Python · pandas · Docker |
 | [**Extração de dados de PDFs**](https://github.com/DevRaulOliveira/extracao-dados-pdf-databricks) | Converte PDFs padronizados em DataFrames por vetores de coordenadas | Databricks · Python · pdfplumber |
+| [**Dashboard de vendas**](https://github.com/DevRaulOliveira/adventure-works-powerbi-dashboard) | Dashboard Power BI conectado ao Access via Power Query (M) e DAX | Power BI · Business Inteligence · Modelagem de dados |
 | [**Monitor de pressão de óleo**](https://github.com/DevRaulOliveira/monitor-pressao-oleo-cpp-tinkercad) | TCC em Mecânica Automotiva: simulação para estimar a vida útil do filtro de óleo | C++ · TinkerCad |
 
 ### 🛠️ Stack
@@ -98,6 +99,7 @@ I turn raw data into business decisions, with governance, quality, and scale. I 
 | [**Database monitoring**](https://github.com/DevRaulOliveira/monitoramento-banco-dados-sql) | Daily validation of update frequency, deadlines, and volume, using a dynamic stored procedure | Oracle 19c · SQL · Power BI |
 | [**Receita Federal Data Pipeline**](https://github.com/DevRaulOliveira/receita-federal-data-pipeline) | Incremental ingestion of Brazil's public CNPJ data, with SHA-256 hashing, auditing, and Parquet output (LGPD anonymization in development) | Python · pandas · Docker |
 | [**PDF data extraction**](https://github.com/DevRaulOliveira/extracao-dados-pdf-databricks) | Turns standardized PDFs into DataFrames using coordinate vectors | Databricks · Python · pdfplumber |
+| [**Sales Dashboard**](https://github.com/DevRaulOliveira/adventure-works-powerbi-dashboard) | Power BI dashboard connected to Microsoft Access via Power Query (M) & DAX | Power BI · Business Inteligence · Data Modeling |
 | [**Oil pressure monitor**](https://github.com/DevRaulOliveira/monitor-pressao-oleo-cpp-tinkercad) | Automotive Mechanics capstone: simulation estimating oil filter lifespan | C++ · TinkerCad |
 
 ### 🛠️ Stack
