@@ -1,7 +1,7 @@
 
 <a id="topo"></a>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=008f11&size=40&center=true&vCenter=true&width=1000&lines=Hi,+helloworld.exe;Running+.+.+.+;:%29)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00E5FF&size=40&center=true&vCenter=true&width=1000&lines=Hi,+helloworld.exe;Running+.+.+.+;:%29)
 
 **[Português](#pt) | [English](#en)**
 
