@@ -42,7 +42,7 @@ Open to opportunities in Data Engineering, Analytics Engineering, and Data Analy
 ![HTML5](https://img.shields.io/badge/HTML-text?style=for-the-badge&logo=html5&logoColor=%23F06529&logoSize=auto&labelColor=%23CECECE&color=%23F06529)
 ![C++](https://img.shields.io/badge/C%2B%2B-text?style=for-the-badge&logo=C%2B%2B&logoColor=%2300599C&logoSize=auto&labelColor=%23CECECE&color=%2300599C)
 
-https://github-readme-stats.vercel.app/api?username=DevRaulOliveira&theme=dark
+- https://github-readme-stats.vercel.app/api?username=DevRaulOliveira&theme=dark
 
 ---
 ## Tools & Platforms
