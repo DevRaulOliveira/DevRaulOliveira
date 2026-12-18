@@ -49,7 +49,7 @@ Transformo dados brutos em decisões de negócio, com governança, qualidade e e
 ![PowerBi](https://img.shields.io/badge/Power%20BI-F2C811.svg?style=for-the-badge&logo=Power-BI&logoColor=black)
 ![Databricks](https://img.shields.io/badge/Databricks-text?style=for-the-badge&logo=Databricks&logoColor=%23FF3621&logoSize=auto&labelColor=%23CECECE&color=%23FF3621)
 ![Azure](https://img.shields.io/badge/Azure-blue.svg?style=for-the-badge&logo=Azure&blue&logoColor=gray)
-![Oracle](https://img.shields.io/badge/ORACLE-text?style=for-the-badge&logo=OracleDatabase&logoColor=%23CECECE&logoSize=auto&labelColor=%23CECECE&color=%23C91111
+![Oracle](https://img.shields.io/badge/ORACLE-text?style=for-the-badge&logo=OracleDatabase&logoColor=%23CECECE&logoSize=auto&labelColor=%23CECECE&color=%23C91111)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![MedalionArchiteture](https://img.shields.io/badge/Medallion_Architecture-text?style=for-the-badge&logo=NoSQL&logoColor=%23F7C202&logoSize=auto&labelColor=%23CECECE&color=%23F7C202)
