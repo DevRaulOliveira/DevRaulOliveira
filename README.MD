@@ -58,6 +58,10 @@ Transformo dados brutos em decisões de negócio, com governança, qualidade e e
 
 **Também:** DAX · Power Query · Modelagem de Dados · ETL · Data Lakehouse · Qualidade de Dados · LGPD
 
+### 📈 Linguagens mais usadas
+ 
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=008f11&text_color=8b949e&bg_color=00000000)
+
 ### 📬 Contato
 
 Aberto a oportunidades em **Engenharia de Dados, Analytics Engineering e Análise de Dados**, em São Paulo ou remoto.
@@ -114,6 +118,10 @@ I turn raw data into business decisions, with governance, quality, and scale. I 
 ![MedalionArchiteture](https://img.shields.io/badge/Medallion_Architecture-text?style=for-the-badge&logo=NoSQL&logoColor=%23F7C202&logoSize=auto&labelColor=%23CECECE&color=%23F7C202)
 
 **Also:** DAX · Power Query · Data Modeling · ETL · Data Lakehouse · Data Quality · LGPD
+
+### 📈 Linguagens mais usadas
+ 
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=008f11&text_color=8b949e&bg_color=00000000)
 
 ### 📬 Contact
 
