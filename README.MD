@@ -14,7 +14,7 @@
 
 ## 🇧🇷 Olá, eu sou o Raul
 
-**Analista de Dados e BI** | Databricks · PySpark · SQL · Power BI · Governança de Dados
+**Analista de Dados e BI** | Databricks · PySpark · SQL · Power BI · Governança de Dados · Data Mesh
 
 Transformo dados brutos em decisões de negócio, com governança, qualidade e escala. Tenho **mais de 3 anos** de experiência com dados logísticos, financeiros e jurídicos, do nível operacional ao executivo. Venho de Logística e Mecânica Automotiva, então entendo a operação por trás dos números.
 
