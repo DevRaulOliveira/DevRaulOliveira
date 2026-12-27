@@ -74,7 +74,7 @@ Aberto a oportunidades em **Engenharia de Dados, Analytics Engineering e Anális
 
 ## 🇺🇸 Hi, I'm Raul
 
-**Data & BI Analyst** | Databricks · PySpark · SQL · Power BI · Data Governance
+**Data & BI Analyst** | Databricks · PySpark · SQL · Power BI · Data Governance · Data Mesh
 
 I turn raw data into business decisions, with governance, quality, and scale. I have **3+ years** of experience with logistics, financial, and legal data, from the operational to the executive level. I come from Logistics and Automotive Mechanics, so I understand the operation behind the numbers.
 
