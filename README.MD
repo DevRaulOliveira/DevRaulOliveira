@@ -39,7 +39,7 @@ Transformo dados brutos em decisões de negócio, com governança, qualidade e e
 | [**Monitoramento de banco de dados**](https://github.com/DevRaulOliveira/monitoramento-banco-dados-sql) | Valida diariamente frequência, prazo e volume das atualizações, com stored procedure dinâmica | Oracle 19c · SQL · Power BI |
 | [**Receita Federal Data Pipeline**](https://github.com/DevRaulOliveira/receita-federal-data-pipeline) | Ingestão incremental dos dados públicos do CNPJ, com hash SHA-256, auditoria e saída em Parquet (anonimização LGPD em desenvolvimento) | Python · pandas · Docker |
 | [**Extração de dados de PDFs**](https://github.com/DevRaulOliveira/extracao-dados-pdf-databricks) | Converte PDFs padronizados em DataFrames por vetores de coordenadas | Databricks · Python · pdfplumber |
-| [**Painel de Performance Comercial**](https://github.com/DevRaulOliveira/adventure-works-powerbi-dashboard) | Análise de vendas em dashboard Power BI (Power Query e DAX) e painel web interativo (Python e Plotly), com base em Excel e testes automatizados | Power BI · Python · Business Intelligence · Modelagem de dados · Visualização de dados |
+| [**Painel de Performance Comercial**](https://github.com/DevRaulOliveira/dashboard-vendas-adventure-works) | Análise de vendas em dashboard Power BI (Power Query e DAX) e painel web interativo (Python e Plotly), com base em Excel e testes automatizados | Power BI · Python · Business Intelligence · Modelagem de dados · Visualização de dados |
 | [**Monitor de pressão de óleo**](https://github.com/DevRaulOliveira/monitor-pressao-oleo-cpp-tinkercad) | TCC em Mecânica Automotiva: simulação para estimar a vida útil do filtro de óleo | C++ · TinkerCad |
 
 ### 🛠️ Stack
@@ -99,7 +99,7 @@ I turn raw data into business decisions, with governance, quality, and scale. I 
 | [**Database monitoring**](https://github.com/DevRaulOliveira/monitoramento-banco-dados-sql) | Daily validation of update frequency, deadlines, and volume, using a dynamic stored procedure | Oracle 19c · SQL · Power BI |
 | [**Receita Federal Data Pipeline**](https://github.com/DevRaulOliveira/receita-federal-data-pipeline) | Incremental ingestion of Brazil's public CNPJ data, with SHA-256 hashing, auditing, and Parquet output (LGPD anonymization in development) | Python · pandas · Docker |
 | [**PDF data extraction**](https://github.com/DevRaulOliveira/extracao-dados-pdf-databricks) | Turns standardized PDFs into DataFrames using coordinate vectors | Databricks · Python · pdfplumber |
-| [**Commercial Performance Dashboard**](https://github.com/DevRaulOliveira/adventure-works-powerbi-dashboard) | Sales analysis in a Power BI dashboard (Power Query & DAX) and an interactive web dashboard (Python & Plotly), built on Excel data with automated tests | Power BI · Python · Business Intelligence · Data Modeling · Data Visualization |
+| [**Commercial Performance Dashboard**](https://github.com/DevRaulOliveira/dashboard-vendas-adventure-works) | Sales analysis in a Power BI dashboard (Power Query & DAX) and an interactive web dashboard (Python & Plotly), built on Excel data with automated tests | Power BI · Python · Business Intelligence · Data Modeling · Data Visualization |
 | [**Oil pressure monitor**](https://github.com/DevRaulOliveira/monitor-pressao-oleo-cpp-tinkercad) | Automotive Mechanics capstone: simulation estimating oil filter lifespan | C++ · TinkerCad |
 
 ### 🛠️ Stack
