@@ -54,12 +54,14 @@ Transformo dados brutos em decisões de negócio, com governança, qualidade e e
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![MedalionArchiteture](https://img.shields.io/badge/Medallion_Architecture-text?style=for-the-badge&logo=NoSQL&logoColor=%23F7C202&logoSize=auto&labelColor=%23CECECE&color=%23F7C202)
+![Git](https://img.shields.io/badge/Git-090D16?style=for-the-badge&logo=git&logoColor=FF9E00)
 
 **Também:** DAX · Power Query · Modelagem de Dados · ETL · Data Lakehouse · Qualidade de Dados · LGPD
 
 ### 📈 Linguagens mais usadas
  
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=00E5FF&text_color=FF9E00&bg_color=090D16)
+![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=DevRaulOliveira&layout=compact&langs_count=8&hide_border=true&title_color=00E5FF&text_color=FF9E00&bg_color=090D16)
+
 
 ### 📬 Contato
 
@@ -114,6 +116,7 @@ I turn raw data into business decisions, with governance, quality, and scale. I 
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 ![MedalionArchiteture](https://img.shields.io/badge/Medallion_Architecture-text?style=for-the-badge&logo=NoSQL&logoColor=%23F7C202&logoSize=auto&labelColor=%23CECECE&color=%23F7C202)
+![Git](https://img.shields.io/badge/Git-090D16?style=for-the-badge&logo=git&logoColor=FF9E00)
 
 **Also:** DAX · Power Query · Data Modeling · ETL · Data Lakehouse · Data Quality · LGPD
 
